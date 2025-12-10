@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagos - Propiedad Horizontal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="welcome-text">
+            <h1>Mis Pagos</h1>
+        </div>
+        <div class="profile-pic">
+            <img src="https://ui-avatars.com/api/?name=Marki&background=random&color=fff" alt="Perfil">
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Estado de Cuenta -->
+        <section class="glass card balance-card">
+            <span>Total a Pagar</span>
+            <div class="balance-amount">$150.00</div>
+            <p style="opacity: 0.8; font-size: 0.9rem;">Vence el 30 de Septiembre</p>
+            <button class="btn btn-primary" style="margin-top: var(--spacing-md); color: var(--primary);">
+                <i class="fa-solid fa-credit-card"></i> Pagar Ahora
+            </button>
+        </section>
+
+        <!-- Historial -->
+        <section class="glass card">
+            <h3 class="card-title">Historial de Transacciones</h3>
+            <div class="transaction-list">
+                <div class="list-item">
+                    <div class="item-info">
+                        <h4>Admin. Agosto</h4>
+                        <span>Agosto 01, 2023</span>
+                    </div>
+                    <span class="tag paid">Pagado</span>
+                </div>
+                <div class="list-item">
+                    <div class="item-info">
+                        <h4>Multa Ruido</h4>
+                        <span>Julio 15, 2023</span>
+                    </div>
+                    <span class="tag paid">Pagado</span>
+                </div>
+                <div class="list-item">
+                    <div class="item-info">
+                        <h4>Reserva BBQ</h4>
+                        <span>Julio 10, 2023</span>
+                    </div>
+                    <span class="tag paid">Pagado</span>
+                </div>
+                <div class="list-item">
+                    <div class="item-info">
+                        <h4>Admin. Julio</h4>
+                        <span>Julio 01, 2023</span>
+                    </div>
+                    <span class="tag paid">Pagado</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <nav class="bottom-nav">
+        <a href="index.html" class="nav-item">
+            <i class="fa-solid fa-house"></i>
+            <span>Inicio</span>
+        </a>
+        <a href="pagos.html" class="nav-item active">
+            <i class="fa-solid fa-wallet"></i>
+            <span>Pagos</span>
+        </a>
+        <a href="reservas.html" class="nav-item">
+            <i class="fa-solid fa-calendar"></i>
+            <span>Reservas</span>
+        </a>
+        <a href="#" class="nav-item">
+            <i class="fa-solid fa-user"></i>
+            <span>Perfil</span>
+        </a>
+    </nav>
+
+</body>
+
+</html>
